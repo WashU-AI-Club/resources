@@ -1,0 +1,179 @@
+\documentclass{article}
+\usepackage{research}
+\setcitestyle{numbers,square,citesep={,}}
+\usepackage[margin=1in]{geometry}
+\setlength{\headwidth}{\textwidth}
+\usepackage{times}
+
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{array}
+\usepackage{url}
+\usepackage{graphicx}
+\usepackage{booktabs}
+
+\usepackage{xcolor}
+\usepackage[colorlinks=true,allcolors=blue]{hyperref}
+\usepackage[capitalize,noabbrev]{cleveref}
+
+% This was modified from the NeurIPS 2027 template.
+
+% A briefing opens with an executive summary where a paper has an abstract.
+\renewenvironment{abstract}{\vskip.075in\centerline{\large\sc
+Executive Summary}\vspace{0.5ex}\begin{quote}}{\par\end{quote}\vskip 1ex}
+
+% Reports are public. Name people and partners only if they have agreed to it.
+% Keep the report to four pages, not counting references.
+% Everything in \fillin{...} shows in blue brackets. Replace each one, including the command.
+\newcommand{\fillin}[1]{\textcolor{blue}{[#1]}}
+
+% \aftergroup also centers the author block. Remove it if there is more than one author.
+\title{\texorpdfstring{\centering\aftergroup\centering}{}State of the Club, \fillin{Month Year}\\[2pt] {\large WashU AI Club}}
+
+% Add more authors with \And between them.
+\author{\fillin{Your Name} \\
+Washington University in St.\ Louis \\
+\texttt{\fillin{email}}
+}
+
+\date{}
+
+\begin{document}
+
+\maketitle
+
+% Write this last. Someone who reads only this paragraph should know what matters.
+\begin{abstract}
+    \fillin{In four or five sentences: how the club is doing, the main goal for this period, the biggest problem, and what you recommend.}
+\end{abstract}
+
+\noindent\textbf{Prepared for:} \fillin{Who will read this}
+
+\noindent\textbf{Decisions needed:}
+\begin{enumerate}
+    \item \textbf{\fillin{Question to decide}} We recommend \fillin{your recommendation}. Needed by \fillin{date}.
+    \item \textbf{\fillin{Question to decide}} We recommend \fillin{your recommendation}. Needed by \fillin{date}.
+\end{enumerate}
+
+\section{Overview}\label{sec:overview}
+
+WashU AI Club promotes AI literacy and responsible, impactful use by teaching students and providing opportunities to prepare for the future.
+
+Table~\ref{tab:status} shows where each part of the club stands.
+
+\begin{table}[h]
+  \centering
+  \caption{Status at a glance.}\label{tab:status}
+  \vspace{4pt}
+  \input{tables/status}
+\end{table}
+
+\section{Progress}\label{sec:progress}
+
+% Copy the goals word for word from the last report. For a first report, delete this table.
+Table~\ref{tab:progress} reviews the goals from the last report, and Table~\ref{tab:numbers} compares the club's numbers.
+
+\begin{table}[h]
+  \centering
+  \caption{Results against the last report's goals.}\label{tab:progress}
+  \vspace{4pt}
+  \input{tables/progress}
+\end{table}
+
+% Keep the same measures in every report so they can be compared.
+\begin{table}[h]
+  \centering
+  \caption{The club in numbers.}\label{tab:numbers}
+  \vspace{4pt}
+  \input{tables/numbers}
+\end{table}
+
+\section{Goals and Key Dates}\label{sec:goals}
+
+The goals for this period are to:
+\begin{enumerate}
+    \item \fillin{Goal that the next report can mark as met or missed}
+    \item \fillin{Goal}
+    \item \fillin{Goal}
+\end{enumerate}
+
+Table~\ref{tab:dates} lists the dates that set the schedule. \fillin{What the dates mean for planning.}
+
+\begin{table}[h]
+  \centering
+  \caption{Key dates.}\label{tab:dates}
+  \vspace{4pt}
+  \input{tables/dates}
+\end{table}
+
+\section{Team and Ownership}\label{sec:team}
+
+Table~\ref{tab:workstreams} lists the club's work and who owns it. \fillin{Which work has no owner, and what should be assigned first.}
+
+\begin{table}[h]
+  \centering
+  \caption{Workstreams, deadlines, and current owners.}\label{tab:workstreams}
+  \vspace{4pt}
+  \input{tables/workstreams}
+\end{table}
+
+% From here on, delete any section with nothing new to say.
+\section{Programs}\label{sec:programs}
+
+\subsection{Events}
+
+\fillin{Events held since the last report and how many people came, then the next event and what it still needs.}
+
+\subsection{Projects}
+
+\fillin{What members are building, who leads it, and what is needed next.}
+
+\subsection{Research}
+
+\fillin{Research that members are part of, who leads it, and how others can join.}
+
+\section{Partnerships}\label{sec:partnerships}
+
+Table~\ref{tab:partners} summarizes each relationship and what it still needs. \fillin{The most important change or decision.}
+
+\begin{table}[h]
+  \centering
+  \caption{Current and potential partners.}\label{tab:partners}
+  \vspace{4pt}
+  \input{tables/partners}
+\end{table}
+
+\section{Outreach and Brand}\label{sec:outreach}
+
+\fillin{Social media, the website, recruiting, and design: what is working and what comes next.}
+
+\section{Resources and Funding}\label{sec:resources}
+
+\subsection{Equipment and Credits}
+
+\fillin{Hardware, API credits, and tools that members can use, and what is missing.}
+
+\subsection{Funding}
+
+% How Student Union categories work: see the source cited below.
+The amount of funding available depends on the category that Student Union assigns to each group~\citep{campuslife}. \fillin{The club's category, current balance, and top spending priorities.}
+
+\section{Risks}\label{sec:risks}
+
+\begin{itemize}
+    \item \textbf{\fillin{Risk}.} \fillin{What could go wrong and what would prevent it.}
+    \item \textbf{\fillin{Risk}.} \fillin{What could go wrong and what would prevent it.}
+\end{itemize}
+
+\section{Next Steps}\label{sec:next}
+
+\begin{enumerate}
+    \item \textbf{By \fillin{date}:} \fillin{Action and owner}
+    \item \textbf{By \fillin{date}:} \fillin{Action and owner}
+    \item \textbf{By \fillin{date}:} \fillin{Action and owner}
+\end{enumerate}
+
+\clearpage
+\bibliography{references}
+\bibliographystyle{research}
+
+\end{document}
