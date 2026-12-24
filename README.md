@@ -1,6 +1,14 @@
 # WashU AI Club resources
 
-Templates and guides from [WashU AI Club](https://washu-ai-club.github.io).
+Templates, guides and logos from [WashU AI Club](https://washu-ai-club.github.io).
+
+## Logo
+
+<img src="logo/logo.png" alt="The WashU AI Club logo: wu above ai, in puffy white letters on a blue sky" width="120">
+
+- [`logo.svg`](logo/logo.svg) stays sharp at any size. Use it for print, such as banners and stickers.
+- [`logo.png`](logo/logo.png) is for slides, documents and posts.
+- [`instagram.png`](logo/instagram.png) is for profile pictures that get cropped to a circle.
 
 ## State of the Club
 
