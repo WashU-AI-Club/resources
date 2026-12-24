@@ -10,4 +10,4 @@ A LaTeX template for a short, regular report on how the club is doing. See [the 
 2. Replace everything in blue brackets in `state-of-the-club.tex` and `tables/`.
 3. Build it with `latexmk -pdf state-of-the-club.tex`.
 
-Reports are public, so name people and partners only if they have agreed to it. Say each thing once and delete sections with nothing new. Keep the goals and numbers in the same format so each report can be compared with the last one.
+Reports are public, so name people and partners only if they have agreed to it. Write "The club will ..." and never "we" or "I". Say each thing once and delete sections with nothing new. Keep the goals and numbers in the same format so each report can be compared with the last one.
